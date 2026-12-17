@@ -1,0 +1,26 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: pcbduphong.PcbDoc   24/11/2026  2:06:21 PM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : pcbduphong-RoundHoles.TXT
+ASCII SlotHoles File : pcbduphong-SlotHoles.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      31mil (0.787mm)                                           Round             26        PTH        9.52inch (241.68mm)
+T2      32mil (0.8mm)                                             Round             6         PTH        5.01inch (127.15mm)
+T3      32mil (0.813mm)                                           Round             3         PTH        0.20inch (5.08mm)
+T4      35mil (0.889mm)                                           Round             28        PTH        12.61inch (320.28mm)
+T5      35mil (0.899mm)                                           Round             4         PTH        1.95inch (49.50mm)
+T6      39mil (0.991mm)                                           Round             3         PTH        0.20inch (5.08mm)
+T7      40mil (1.016mm)                                           Round             4         PTH        2.55inch (64.89mm)
+T8      40mil (1.016mm)                                           Slot              6         PTH        5.56inch (141.27mm)
+T9      45mil (1.143mm)                                           Round             5         PTH        1.48inch (37.59mm)
+T10     50mil (1.27mm)                                            Slot              3         PTH        1.20inch (30.41mm)
+T11     51mil (1.3mm)                                             Round             2         PTH        0.14inch (3.50mm)
+T12     70mil (1.778mm)                                           Round             1         PTH        0.00inch (0.00mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              91
+
+Total Processing Time (hh:mm:ss) : 00:00:00

@@ -1,0 +1,15 @@
+Removed Pin From Net: NetName=NetCx3_2 Pin=IC1-3
+Removed Pin From Net: NetName=TRIG Pin=IC1-7
+Removed Pin From Net: NetName=NetIC1_2 Pin=R6-1
+Removed Pin From Net: NetName=NetIC1_2 Pin=R8-2
+Added Pin To Net: NetName=TRIG Pin=IC1-1
+Added Pin To Net: NetName=NetCx3_2 Pin=IC1-5
+Added Pin To Net: NetName=NetIC1_2 Pin=IC1-7
+Added Pin To Net: NetName=NetIC1_2 Pin=R8-1
+Added Pin To Net: NetName=NetIC1_3 Pin=IC1-3
+Added Pin To Net: NetName=NetIC1_3 Pin=VR1-2
+Added Net: Name=NetIC1_3
+Added Pin To Net: NetName=NetIC1_6 Pin=IC1-6
+Added Pin To Net: NetName=NetIC1_6 Pin=R6-1
+Added Pin To Net: NetName=NetIC1_6 Pin=R8-2
+Added Net: Name=NetIC1_6
